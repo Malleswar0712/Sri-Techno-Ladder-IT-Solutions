@@ -151,7 +151,7 @@ nav ul li a:hover, nav ul li a.active {
 }
 /* Hero Section */
 .hero {
-    background: url('../images/back2.jpg');
+    background: url('images/back2.jpg');
     background-size: cover;
     background-position: center;
     height: 120vh;
@@ -1014,4 +1014,5 @@ footer {
     .slider-controls {
         top: calc(100% + 20px);
     }
+
 }
